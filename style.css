@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     padding: 0px;
+   
 } 
 /* logo degine */
 .logo{
@@ -10,4 +11,87 @@
 .r{
     color: orange;
 
+}
+/* batton style  */
+.commonb{
+    color: white;
+    background-color: orange;
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+.commonb2{
+    color: orange;
+    background-color:transparent;
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 3px;
+    margin: 10px;
+    padding: 10px 30px;
+    font-weight: bold;
+    border: 1px solid #c95c37;
+}
+
+/* nav both side editig  */
+.navp{
+    display: flex;
+    
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    margin: 0px auto;
+    padding: 10px;
+    max-width: 1200px;
+
+}
+
+/* removing ankor tag under line */
+.navbox a{
+  text-decoration: none;
+  color: black;
+
+
+}
+.divp{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+/* hero s 2 side e ek side e image are side e text  */
+.heros{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+.heros div img{
+    width: 400px;
+}
+.name{
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+.backgroudc{
+    background-color:rgb(248, 238, 220) ;
+}
+.mebox{
+    
+    align-items: center;
+    text-align: center;
+    margin: 0px auto;
+    max-width: 1200px;
+    padding: 50px;
+    
+}
+.gread-card{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px;
+}
+.aboutme{
+    
 }
